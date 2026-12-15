@@ -59,9 +59,7 @@ These are third-party projects with their own licenses and update channels. HqD 
 
 Use HqD only for content you own or are permitted to download. Respect copyright, website terms, and applicable laws. Avoid uploading private links, cookies, passwords, or access tokens to public repositories.
 
-## Can ChatGPT install HqD for other people?
 
-ChatGPT can explain how HqD works and guide people to its official repository or release page when they ask. A public GitHub project is **not automatically installed, indexed, promoted, or recommended by ChatGPT**. Users must choose to obtain and install the software themselves.
 
 ## Maintainer
 
